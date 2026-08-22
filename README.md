@@ -1,3 +1,5 @@
+<img width="1366" height="768" alt="Screenshot (657)" src="https://github.com/user-attachments/assets/2fe45370-1ddf-4415-83ad-ae46c9d8b0d7" />
+
 # online_course_learning_dashboard
 
 A new Flutter project.
